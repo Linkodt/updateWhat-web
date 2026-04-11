@@ -1,0 +1,58 @@
+---
+# 拼写检查配置文件
+
+# 要检查的文件
+files:
+  - "*.md"
+  - "*.mdx"
+  - "*.txt"
+  - "README.md"
+  - "CONTRIBUTING.md"
+
+# 忽略的文件
+exclude_files:
+  - "node_modules/**/*"
+  - ".next/**/*"
+  - "pnpm-lock.yaml"
+  - "*.log"
+
+# 自定义词典
+dictionary:
+  - UpdateWhat
+  - Nextjs
+  - Next
+  - Tailwindcss
+  - Tailwind
+  - TypeScript
+  - TypeScript's
+  - ESLint
+  - GitHub
+  - Copilot
+  - Claude
+  - Cursor
+  - OpenAI
+  - Volces
+  - Ark
+  - pnpm
+  - tsconfig
+  - jsx
+  - tsx
+  - env
+  - api
+  - ui
+  - MVP
+  - AI
+  - README
+  - LICENSE
+  - CODEOWNERS
+  - CONTRIBUTING
+  - Dependabot
+  - workflows
+  - eslintrc
+  - postcss
+  - nextjs
+  - react
+  - github
+  - openai
+  - kodt
+  - Linkodt
